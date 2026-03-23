@@ -70,16 +70,3 @@ public class Main {
     }
 }
 
-/*
-* Map<String, Double> userBalances = balances.get(userId);
-*
-* balances has key and value paired, and get method gives you the value not key, then how does it stores the value to the key-paired map object.
-*
-*Map.Entry<String, Double> entry : userBalances.entrySet())
-*
-* what is does ?
-*
-*    System.out.printf("   gets back ₹%.2f from %s%n", amount, otherName);
-*
-* Explain this line.
-* */
